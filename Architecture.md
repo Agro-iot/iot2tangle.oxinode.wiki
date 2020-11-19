@@ -1,5 +1,5 @@
 # Architecture
-![Com IoT_Agro_IoT2Tangle_Architecture_v1](https://user-images.githubusercontent.com/51343893/99637023-80d97180-2a01-11eb-9b4e-d094c20f95b5.png)
+![Com iot_iot2tangle_Architecture_Diagram_v1](https://user-images.githubusercontent.com/51343893/99695274-9fb02600-2a4a-11eb-8544-84ea15da170d.png)
 
 # Hardware Components
 ## ESP32
