@@ -2,3 +2,4 @@
 * [Architecture](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Architecture)
 * [Implementation Plan](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Implementation-Plan)
 * [Skills Learned](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Skills-Learned)
+* [References](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/References)
