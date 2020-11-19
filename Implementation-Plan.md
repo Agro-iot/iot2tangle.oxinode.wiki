@@ -1,4 +1,3 @@
-# Implementation Plan
 ## A. Purchase required Hardware:
 1.  ESP32-38PINOUT
 2. MAX30102 - MH-ET LIVE
