@@ -1,12 +1,12 @@
 ![Oxinode Banner](https://user-images.githubusercontent.com/51343893/99599291-47c8df00-29b8-11eb-9485-ace8ebf45acf.png)
 
-The Oxinode is a Secure Remote Control System for Oxygen and Pulse levels which has been developed by integrating an [ESP32](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Architecture#esp32!), a MAX30102, a [3D Printed Case](https://www.thingiverse.com/thing:4658384!), and the [iot2tangle stack](https://github.com/iot2tangle!) (Iot Stack, Keepy, Streams Gateway, and Streams Subscriber).
+The Oxinode is a Secure Remote Control System for Oxygen and Pulse levels which has been developed by integrating an [ESP32](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Architecture#esp32), a MAX30102, a [3D Printed Case](https://www.thingiverse.com/thing:4658384), and the [iot2tangle stack](https://github.com/iot2tangle) (Iot Stack, Keepy, Streams Gateway, and Streams Subscriber).
 
 ## Use Cases
 The Oxinode sends Pulse and Oxygen data to the [tangle](https://blog.iota.org/the-tangle-an-illustrated-introduction-4d5eae6fe8d4!), and allows the **commercialization** of the data value. Also, it is a quick mechanism to detect possible symptoms of COVID19, and a potential tool for doctors to take Preasure and Pulse measurements that they can relay on.
 
 ## Potential
-The same principle could be applied with wearable technologies (i.e. Smartwatch) adding other sensors such GPS and temperature to have a full picture of the end users lifestyle. Thanks to [IOTA Streams Framework](https://www.iota.org/solutions/streams!) the user is always in control of its own data, and can profit from it by deciding who and when others are accessing the produced data.
+The same principle could be applied with wearable technologies (i.e. Smartwatch) adding other sensors such GPS and temperature to have a full picture of the end users lifestyle. Thanks to [IOTA Streams Framework](https://www.iota.org/solutions/streams) the user is always in control of its own data, and can profit from it by deciding who and when others are accessing the produced data.
 
 ## Future Challenges
 Reduce the size of the prototype to a wearable device, or reuse available hardaware for smartwatches and develop the applications to read sensor data and send it to the tangle. In this case the most likely mechanism would be through LTE.
