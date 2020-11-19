@@ -1,6 +1,6 @@
 ![Oxinode Banner](https://user-images.githubusercontent.com/51343893/99599291-47c8df00-29b8-11eb-9485-ace8ebf45acf.png)
 
-The Oxinode is a Secure Remote Control System for Oxygen and Pulse levels which has been developed by integrating an ESP32, a MAX30102, a 3D Printed Case, and the [iot2tangle stack](https://github.com/iot2tangle!) (Iot Stack, Keepy, Streams Gateway, and Streams Subscriber).
+The Oxinode is a Secure Remote Control System for Oxygen and Pulse levels which has been developed by integrating an ESP32, a MAX30102, a [3D Printed Case](https://www.thingiverse.com/thing:4658384!), and the [iot2tangle stack](https://github.com/iot2tangle!) (Iot Stack, Keepy, Streams Gateway, and Streams Subscriber).
 
 ## Use Cases
 The Oxinode sends Pulse and Oxygen data to the [tangle](https://blog.iota.org/the-tangle-an-illustrated-introduction-4d5eae6fe8d4!), and allows the **commercialization** of the data value. Also, it is a quick mechanism to detect possible symptoms of COVID19, and a potential tool for doctors to take Preasure and Pulse measurements that they can relay on.
