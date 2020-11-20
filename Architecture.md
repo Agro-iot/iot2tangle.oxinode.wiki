@@ -1,5 +1,5 @@
 # Architecture
-![Com iot_iot2tangle_Architecture_Diagram_v1 2](https://user-images.githubusercontent.com/51343893/99749336-8aafb300-2a9b-11eb-8fc7-d80f0112be24.png)
+![iot2tangle oxinode_Architecture_Diagram_v1 3](https://user-images.githubusercontent.com/51343893/99749865-80da7f80-2a9c-11eb-918b-b5a3986dc25d.png)
 
 # Hardware Components
 ## ESP32
