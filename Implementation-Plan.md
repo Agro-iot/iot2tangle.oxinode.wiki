@@ -1,5 +1,5 @@
 # A. Purchase required Hardware:
-1.  ESP32-38PINOUT
+1. [ESP32-38PINOUT](iot2tangle.oxinode)
 2. MAX30102 - MH-ET LIVE
 3. SSD1306 OLED Display 128x64 Pixel 0.96 inch - I2C Bus for ESP32
 4. 1200mAh 3.7V Li-Poly Battery with JST-PH Cable
