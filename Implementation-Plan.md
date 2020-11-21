@@ -1,5 +1,5 @@
 # A. Purchase required Hardware:
-1. ESP32-38PINOUT
+1. [ESP32-38PINOUT](https://www.amazon.com/HiLetgo-ESP-WROOM-32-Development-Microcontroller-Integrated/dp/B0718T232Z/ref=sr_1_1_sspa?dchild=1&keywords=esp32&qid=1605923183&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzUjlBUEtGNlNaWVBCJmVuY3J5cHRlZElkPUExMDMxMjIwMzc3WjZOTE1OV1pISCZlbmNyeXB0ZWRBZElkPUEwMjA4NDMxMk8zUVNWVlRSVEExTiZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)
 2. MAX30102 - MH-ET LIVE
 3. SSD1306 OLED Display 128x64 Pixel 0.96 inch - I2C Bus for ESP32
 4. 1200mAh 3.7V Li-Poly Battery with JST-PH Cable
