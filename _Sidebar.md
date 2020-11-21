@@ -1,5 +1,6 @@
 * [Home](https://github.com/Agro-iot/iot2tangle.oxinode/wiki)
 * [Architecture](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Architecture)
+* [Circuit Diagram](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Circuit-Diagram)
 * [Hardware Components](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Hardware-Components)
 * [Software Components](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Software-Components)
 * [Implementation Plan](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Implementation-Plan)
