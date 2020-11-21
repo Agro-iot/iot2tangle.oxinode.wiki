@@ -7,7 +7,7 @@
 6. [TP4056 Micro 5V 1A USB 18650 - Lithium Battery Charging Board Charger Module](https://www.amazon.com/SongHe-Lithium-Charging-Protection-Functions/dp/B082XJXQS6/ref=sr_1_21?dchild=1&keywords=1pc+TP4056&qid=1605924290&sr=8-21) 
 7. [30 AWG Flexible Silicone Wire Electric](https://www.amazon.com/StrivedayTM-Flexible-Silicone-electronic-electrics/dp/B01KQ2JNLI/ref=sr_1_2?dchild=1&keywords=CABLE+electronic&qid=1605924796&sr=8-2)
 # B. Printout 3D components:
-* Oxinode Case
+* [Oxinode Case](https://github.com/Agro-iot/iot2tangle.oxinode/tree/main/3D%20Case)
 # C. Review Architecture Diagram
 * [Architecture Diagram](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Architecture)
 # D. Connect the Circuits
