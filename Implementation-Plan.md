@@ -11,7 +11,7 @@
 # C. Review Architecture Diagram
 * [Architecture Diagram](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Architecture)
 # D. Connect the Circuits
-* Circuit Diagram Here!
+* [Oxinode Circuit Diagram](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Circuit-Diagram)
 # E. Set up development environment
 1. Set up Virtual Machine for Oxinode Server 
 2. Ubuntu Server 20.04 LTS. 
