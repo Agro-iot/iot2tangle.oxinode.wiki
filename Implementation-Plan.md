@@ -5,6 +5,7 @@
 4. [1200mAh 3.7V Li-Poly Battery with JST-PH Cable](https://www.amazon.com/Battery-Packs-Lithium-Polymer-1200mAh/dp/B00J2QET64/ref=sr_1_7?dchild=1&keywords=3.7V+1000mah+Li-Poly+Battery&qid=1605924099&sr=8-7)
 5. [Vertical Slide Switch SPDT 1P2T with 3 Pins PCB Panel](https://www.amazon.com/Cylewet-Vertical-Switch-Arduino-CYT1016/dp/B01N7NCW8N/ref=sr_1_3?dchild=1&keywords=Vertical+Slide+Switch+SPDT&qid=1605924207&sr=8-3)
 6. [TP4056 Micro 5V 1A USB 18650 - Lithium Battery Charging Board Charger Module](https://www.amazon.com/SongHe-Lithium-Charging-Protection-Functions/dp/B082XJXQS6/ref=sr_1_21?dchild=1&keywords=1pc+TP4056&qid=1605924290&sr=8-21) 
+7. [30 AWG Flexible Silicone Wire Electric](https://www.amazon.com/StrivedayTM-Flexible-Silicone-electronic-electrics/dp/B01KQ2JNLI/ref=sr_1_2?dchild=1&keywords=CABLE+electronic&qid=1605924796&sr=8-2)
 # B. Printout 3D components:
 * Oxinode Case
 # C. Review Architecture Diagram
