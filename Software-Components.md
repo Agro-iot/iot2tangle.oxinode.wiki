@@ -9,7 +9,8 @@ IOT2TANGLE provides with [code to integrate the ESP32](https://github.com/iot2ta
 * **BH1750** (ROHM) - Ambient Light Sensor. -> Connected by I2C Bus via: GPIO33/SDA and GPIO32/SCL.
 * **Generic Adjustable Sound Sensor with digital output** (like KY038 Module) - -> Digital Signal on GPIO21, GPIO22 to GND (to enable sound data collection).
 
-# Broker EMQX
+# EMQ X Broker
+Is an open source IoT MQTT message broker based on the Erlang/OTP platform. Erlang/OTP is an excellent Soft-Realtime, Low-Latency and Distributed development platform. MQTT is a lightweight message exchange protocol using publish-subscribe pattern.
 
 # IOTA Hornet
 
