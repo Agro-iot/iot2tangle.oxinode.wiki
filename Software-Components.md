@@ -9,12 +9,12 @@ IOT2TANGLE provides with [code to integrate the ESP32](https://github.com/iot2ta
 * **BH1750** (ROHM) - Ambient Light Sensor. -> Connected by I2C Bus via: GPIO33/SDA and GPIO32/SCL.
 * **Generic Adjustable Sound Sensor with digital output** (like KY038 Module) - -> Digital Signal on GPIO21, GPIO22 to GND (to enable sound data collection).
 
-# Keepy
+# Broker EMQX
 
 # IOTA Hornet
 
-## Grafana
+## Web Aplication
 
-# Streams-HTTP-Gateway
+# Streams-MQTT-Gateway
 
 # Streams Subscriber
