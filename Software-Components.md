@@ -1,5 +1,5 @@
-# Oxinode ESP32 with I2T Sensors Stack -- HTTP Protocol
-This reporsitory adds functionality on top of [ESP32 HTTP Sender from IOT2TANGLE](https://github.com/iot2tangle/ESP32/tree/main/http-sender).
+# Oxinode ESP32 with I2T Sensors Stack -- MQTT Protocol
+This reporsitory adds functionality on top of [ESP32 HTTP Sender from IOT2TANGLE](https://github.com/Agro-iot/iot2tangle.oxinode/tree/main/mqtt-sender).
 
 IOT2TANGLE provides with [code to integrate the ESP32](https://github.com/iot2tangle/ESP32) and a give set of generic sensors (I2T sensor's stack). These are just suggested sensors and you can always add some other peripherals required by your project, however the sensors listed here are fully compatible and will be automatically detected when you connect them.
 
