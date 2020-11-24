@@ -12,6 +12,7 @@ IOT2TANGLE provides with [code to integrate the ESP32](https://github.com/Agro-i
 # EMQ X Broker
 Is an open source IoT MQTT message broker based on the Erlang/OTP platform. Erlang/OTP is an excellent Soft-Realtime, Low-Latency and Distributed development platform. MQTT is a lightweight message exchange protocol using publish-subscribe pattern.
 [Documentation](https://docs.emqx.io/broker/latest/en/getting-started/start.html).
+
 To Install MQTT Broker, follow the [Setup an MQTT Broker (EMQX)](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Setup-an-MQTT-Broker-(EMQX)) manual.
 
 # IOTA Hornet
