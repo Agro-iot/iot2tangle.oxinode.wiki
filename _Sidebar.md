@@ -4,6 +4,6 @@
 * [Hardware Components](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Hardware-Components)
 * [Software Components](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Software-Components)
 * [Implementation Plan](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Implementation-Plan)
-* [Setup-an-MQTT-Broker-(EMQX)](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Setup-an-MQTT-Broker-(EMQX))
+* [Setup an MQTT Broker-(EMQX)](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Setup-an-MQTT-Broker-(EMQX))
 * [Skills Learned](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Skills-Learned)
 * [References](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/References)
