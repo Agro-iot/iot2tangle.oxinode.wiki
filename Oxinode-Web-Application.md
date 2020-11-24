@@ -14,6 +14,13 @@ En la mayoria de preguntas se responde un si
 > $ sudo mysql_secure_installation
 ```
 
+Crear la base de datos que se utilizara para el almacenamiento de los datos
+```
+> $ mysql -u [user] -p
+```
+```
+mysql > create database [name]
+```
 ## Instalar nvm (Node Version Manager) (Recomendado)
 Se recomienda nvm para tener multiples versiones de Node js instalado ademas de su facil instalacion
 
@@ -69,7 +76,12 @@ Se recomienda el uso de Git para clonar con facilidad los repositorios
 > $ sudo apt-get install git
 ```
 
-## PM2
+## Cloudinary 
+Es necesario tener una cuenta en cloudinary para el almacenamiento de las imagenes utilizadas en el perfil del usuario
+
+Registrarse si no se posee cuenta en [Cloudinary](https://cloudinary.com/users/login)
+
+## PM2 (Recomendado)
 Es un administrador de procesos para el tiempo de ejecución de JavaScript Node.js. que nos ayudara a mantener nuestro codigo en ejecucion en segundo plano
 Si se tiene npm instalado
 ```
