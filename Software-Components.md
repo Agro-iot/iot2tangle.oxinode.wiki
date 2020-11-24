@@ -14,10 +14,14 @@ Is an open source IoT MQTT message broker based on the Erlang/OTP platform. Erla
 [Documentation](https://docs.emqx.io/broker/latest/en/getting-started/start.html)
 
 # IOTA Hornet
-To Install IOTA Hornet, follow this manual [Hornet Playbook](https://github.com/nuriel77/hornet-playbook)
+To Install IOTA Hornet, follow the [Hornet Playbook](https://github.com/nuriel77/hornet-playbook) manual.
 
-# Web Aplication
+# Oxinode Web Aplication
+To Install Oxinode Web Application, follow the [Oxinode Web Application](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Oxinode-Web-Application) manual.
 
 # Streams-MQTT-Gateway
+To Install the MQTT Gateway, follow the [I2T MQTT Gateway](https://github.com/iot2tangle/Streams-mqtt-gateway) manual.
 
 # Streams Subscriber
+To Install Streams Subscriber, follow the [I2T Streams Subscriber](https://github.com/iot2tangle/Example-streams-subscriber) manual.
+
