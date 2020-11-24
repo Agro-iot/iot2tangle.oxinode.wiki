@@ -16,14 +16,14 @@
 1. Set up Virtual Machine for Oxinode Server 
 2. Ubuntu Server 20.04 LTS. 
 3. Install IOTA Hornet
-4. Install Keepy along side IOTA Hornet
-5. Install Stream-Gateway-HTTP
-6. Install Oxinode Web Application
+4. Install Oxinode Web Application
+5. Install MQTT Broker
+6. Install Stream-Gateway-MQTT
 7. Install ESP32 Repositories and IoTSensor Stack
 8. Setup the Oxinode Client (Streams-Subscriber) for remote reading from the tangle.
 # F. Turn on the components
-1. Start Stream-Gateway 
-2. Start Keepy
-3. Start Oxinode
-4. Start IOTA Hornet
-5. Start Oxinode Web Application
+1. Start IOTA Hornet 
+2. Start Oxinode Web Application
+3. Start MQTT Broker
+4. Start Stream-Gateway-MQTT
+5. Start IoTSensor Stack - mqtt-sender
