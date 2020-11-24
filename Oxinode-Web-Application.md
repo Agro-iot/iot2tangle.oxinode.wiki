@@ -29,6 +29,11 @@ Cerrar y volver la terminal o ejecutar este comando para Reinicializar su sesió
 > $ ~/.bashrc
 ```
 
+Por ultimo instalar la ultima version estable de Node js
+```
+> $ nvm install --lts
+```
+
 ## Instalar Node js
 (Saltar este paso si se ha instalado nvm) 
 
@@ -64,15 +69,55 @@ Se recomienda el uso de Git para clonar con facilidad los repositorios
 > $ sudo apt-get install git
 ```
 
+## PM2
+Es un administrador de procesos para el tiempo de ejecución de JavaScript Node.js. que nos ayudara a mantener nuestro codigo en ejecucion en segundo plano
+Si se tiene npm instalado
+```
+> $ npm i pm2 -g
+```
+o con yarn
+```
+> $ yarn global add pm2
+```
+
 # Instalacion y ejecucion de la aplicacion web
 ## Servidor
 Clonar el repositorio publico del backend de oxinode
 ```
 > $ git clone https://github.com/israel-lpz/Oxinode-backend.git
 ```
+Instalar las dependencias
 ```
 > $ cd Oxinode-backend
 ```
 ```
 > $ yarn install 
 ```
+Editar el archivo de configuracion de la conexion BD para poner las credenciales
+```
+> $ nano ./src/DB/configDB.ts
+```
+Editar el archivo .env para poner las credenciales de cloudinary
+```
+> $ nano ./.env
+```
+Compilar el backend
+Si se tiene yarn 
+```
+> $ yarn build
+```
+o con npm
+```
+> $ npm run build
+```
+
+Si se tiene PM2 para iniciarlo en segundo plano 
+```
+> $ pm2 start build/
+```
+De lo contrario
+```
+> $ node build/
+```
+
+## Frontend
