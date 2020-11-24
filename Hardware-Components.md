@@ -16,3 +16,5 @@ diode dot-matrix graphic display system. It consists of 128 segments and 64commo
 
 # TP4056
 Is a complete constant-current/constant-voltage linear charger for single cell lithium-ion batteries. Its SOP package and low external component count make the TP4056 ideally suited for portable applications. Furthermore, the TP4056 can work within USB and wall adapter, here the [TP4056 Data Sheet.pdf](www.tp4056.com/d/tp4056.pdf)
+
+![TP4056](https://user-images.githubusercontent.com/69220256/100050809-40566b00-2de8-11eb-9173-a247f7c7f71a.png)
