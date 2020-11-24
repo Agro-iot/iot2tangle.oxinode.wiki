@@ -54,4 +54,25 @@ En el caso de Ubuntu 18.04LTS ejecutar el comando
 > $ curl -o- -L https://yarnpkg.com/install.sh | bash
 ```
 
+Se recomienda cerrar y abrir la consola de nuevo para disponer de los comandos
+
 En caso de tener otro sistema operativo o mas documentacion revisar el siguiente manual de instalacion de [Yarn](https://classic.yarnpkg.com/es-ES/docs/install/)
+
+## Git
+Se recomienda el uso de Git para clonar con facilidad los repositorios
+```
+> $ sudo apt-get install git
+```
+
+# Instalacion y ejecucion de la aplicacion web
+## Servidor
+Clonar el repositorio publico del backend de oxinode
+```
+> $ git clone https://github.com/israel-lpz/Oxinode-backend.git
+```
+```
+> $ cd Oxinode-backend
+```
+```
+> $ yarn install 
+```
