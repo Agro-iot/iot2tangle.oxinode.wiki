@@ -113,6 +113,11 @@ Editar el archivo .env para poner las credenciales de cloudinary
 ```
 > $ nano ./.env
 ```
+Modificar el archivo util.ts para modificar las credenciales del Broker MQTT
+```
+> $ nano ./src/Utils/Utils.ts
+```
+
 Compilar el backend
 Si se tiene yarn 
 ```
