@@ -17,7 +17,7 @@ To Install MQTT Broker, follow the [Setup an MQTT Broker (EMQX)](https://github.
 # IOTA Hornet
 To Install IOTA Hornet, follow the [Hornet Playbook](https://github.com/nuriel77/hornet-playbook) manual.
 
-# Oxinode Web Aplication
+# Oxinode Web Application
 To Install Oxinode Web Application, follow the [Oxinode Web Application](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Oxinode-Web-Application) manual.
 
 # Streams-MQTT-Gateway
