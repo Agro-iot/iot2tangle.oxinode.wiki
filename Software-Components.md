@@ -14,6 +14,7 @@ Is an open source IoT MQTT message broker based on the Erlang/OTP platform. Erla
 [Documentation](https://docs.emqx.io/broker/latest/en/getting-started/start.html)
 
 # IOTA Hornet
+To Install IOTA Hornet, follow this manual [Hornet Playbook](https://github.com/nuriel77/hornet-playbook)
 
 # Web Aplication
 
