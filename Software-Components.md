@@ -1,7 +1,7 @@
 # Oxinode ESP32 with I2T Sensors Stack -- MQTT Protocol
 This reporsitory adds functionality on top of [ESP32 MQTT Sender from IOT2TANGLE](https://github.com/Agro-iot/iot2tangle.oxinode/tree/main/mqtt-sender).
 
-IOT2TANGLE provides with [code to integrate the ESP32](https://github.com/iot2tangle/ESP32) and a give set of generic sensors (I2T sensor's stack). These are just suggested sensors and you can always add some other peripherals required by your project, however the sensors listed here are fully compatible and will be automatically detected when you connect them.
+IOT2TANGLE provides with [code to integrate the ESP32](https://github.com/Agro-iot/iot2tangle.oxinode/) and a give set of generic sensors (I2T sensor's stack). These are just suggested sensors and you can always add some other peripherals required by your project, however the sensors listed here are fully compatible and will be automatically detected when you connect them.
 
 * **MAX30102** is an integrated pulse oximetry and heart-rate monitor biosensor module. It includes internal LEDs, photodetectors, optical elements, and low-noise electronics with ambient light rejection. The MAX30102 provides a complete system solution to ease the design-in process for mobile and wearable devices.
 * **BME280** (Bosch) - Temperature, Humidity and Pressure sensor. -> Connected by I2C Bus via: GPIO33/SDA and GPIO32/SCL --- Be careful with the supply of this sensor, the BM280 is powered with 3.3V, if your module does not have a voltage regulator (some modules do not have it) the sensor can be damaged if you supply 5V.
