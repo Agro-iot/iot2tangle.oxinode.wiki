@@ -12,5 +12,7 @@ Is an integrated pulse oximetry and heart-rate monitor module. It includes inter
 Is a single-chip CMOS OLED/PLED driver with controller for organic / polymer light emitting
 diode dot-matrix graphic display system. It consists of 128 segments and 64commons. This IC is designed for Common Cathode type OLED panel, here the [SSD1306 Data Sheet.pdf](https://cdn-shop.adafruit.com/datasheets/SSD1306.pdf)
 
+![ssd1306](https://user-images.githubusercontent.com/69220256/100049849-40556b80-2de6-11eb-9648-9aa653257cbb.jpg)
+
 # TP4056
 Is a complete constant-current/constant-voltage linear charger for single cell lithium-ion batteries. Its SOP package and low external component count make the TP4056 ideally suited for portable applications. Furthermore, the TP4056 can work within USB and wall adapter, here the [TP4056 Data Sheet.pdf](www.tp4056.com/d/tp4056.pdf)
