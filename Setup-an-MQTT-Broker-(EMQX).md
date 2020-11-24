@@ -1,5 +1,5 @@
 At this moment there is no Windows procedure. Here the instructions for a Linux based O.S. First, donwload the required repostories.
-repostitories 
+[other distributions](https://www.emqx.io/downloads#broker) 
 ```
 wget https://www.emqx.io/downloads/broker/v4.1.0/emqx-ubuntu18.04-v4.1.0.zip
 unzip emqx-ubuntu18.04-v4.1.0.zip
