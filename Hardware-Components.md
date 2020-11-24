@@ -6,7 +6,7 @@ Is the most integrated solution for Wi-Fi + Bluetooth applications in the indust
 # MAX30102
 Is an integrated pulse oximetry and heart-rate monitor module. It includes internal LEDs, photodetectors, optical elements, and low-noise electronics with ambient light rejection. The MAX30102 provides a complete system solution to ease the design-in process for mobile and wearable devices. For more details, here the [MAX30102 Data Sheet.pdf](https://datasheets.maximintegrated.com/en/ds/MAX30102.pdf)
 
-![MAX30102](https://user-images.githubusercontent.com/69220256/100048374-a63ff400-2de2-11eb-8bae-7c1ab8ff7dec.jpg)
+![MAX30102](https://user-images.githubusercontent.com/69220256/100048486-ee5f1680-2de2-11eb-9748-49b164458f8a.jpg)
 
 # SSD1306
 Is a single-chip CMOS OLED/PLED driver with controller for organic / polymer light emitting
