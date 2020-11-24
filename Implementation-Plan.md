@@ -14,7 +14,7 @@
 * [Oxinode Circuit Diagram](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Circuit-Diagram)
 # E. Set up development environment
 1. Set up Virtual Machine for Oxinode Server 
-2. Ubuntu Server 20.04 LTS. 
+2. Ubuntu Server 18.04 LTS. 
 3. Install IOTA Hornet
 4. Install Oxinode Web Application
 5. Install MQTT Broker
