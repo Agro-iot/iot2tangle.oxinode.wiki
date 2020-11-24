@@ -9,7 +9,7 @@
 # B. Printout 3D components:
 * [Oxinode Case](https://github.com/Agro-iot/iot2tangle.oxinode/tree/main/3D%20Case)
 # C. Review Architecture Diagram
-* [Architecture Diagram](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Architecture)
+* [Architecture Diagram](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Architecture-Diagram)
 # D. Connect the Circuits
 * [Oxinode Circuit Diagram](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Circuit-Diagram)
 # E. Set up development environment
