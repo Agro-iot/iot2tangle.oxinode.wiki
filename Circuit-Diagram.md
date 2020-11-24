@@ -1,5 +1,20 @@
 ![circuit_oxinode](https://user-images.githubusercontent.com/69220256/100068492-9dace500-2e05-11eb-83e0-874c20924ee5.png)
 
 * ESP32 Pin G32 to MAX30102 Pin SCL
+* ESP32 Pin G33 to MAX30102 Pin SDA
+* ESP32 Pin 3V3 to MAX30102 Pin VCC
+* ESP32 Pin GND to MAX30102 Pin GND
 
 
+* ESP32 Pin G32 to SSD1306 Pin SCL
+* ESP32 Pin G33 to SSD1306 Pin SDA
+* ESP32 Pin 3V3 to SSD1306 Pin VCC
+* ESP32 Pin GND to SSD1306 Pin GND
+
+
+* TP4056 PIN OUT+ to ESP32 Pin V5
+* TP4056 PIN OUT- to ESP32 Pin GND
+
+
+* BATTERY WIRE(+) to TP4056 Pin B+
+* BATTERY WIRE(-) to TP4056 Pin B-
