@@ -132,4 +132,57 @@ De lo contrario
 > $ node build/
 ```
 
+El puerto por defecto del backend es 3001
+
+## Server para el frontend
+Clonar el repositorio publico 
+```
+> $ git clone https://github.com/israel-lpz/Oxinode-server-frontend.git 
+```
+```
+> $ cd Oxinode-server-frontend.git 
+```
+```
+> $ yarn install
+```
+
 ## Frontend
+Clonar el repositorio publico del frontend de oxinode
+```
+> $ git clone https://github.com/israel-lpz/Oxinode-frontend.git 
+```
+Instalar las dependencias
+```
+> $ cd Oxinode-frontend
+```
+```
+> $ yarn install 
+```
+Editar el archivo .env para especificar la url del backend
+```
+> $ nano ./src/env.ts
+```
+
+Compilar el frontend
+
+```
+> $ yarn build
+```
+
+Copiar el contenido de la carpeta build dentro de la carpeta oxinode-server-frontend/public
+
+ir a la carpeta de oxinode-server-frontend
+```
+> $ cd [Directorio de oxinode-server-frontend]
+```
+
+Si se tiene pm2
+
+```
+> $ pm2 start ./src
+```
+
+Si no se tiene
+```
+> $ node ./src
+```
