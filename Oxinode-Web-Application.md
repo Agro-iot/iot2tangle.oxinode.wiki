@@ -109,15 +109,27 @@ Editar el archivo de configuracion de la conexion BD para poner las credenciales
 ```
 > $ nano ./src/DB/configDB.ts
 ```
+```
+database: "yourdatabasename",
+host: "youripaddress",
+password: "yourpassword",
+username: "yourusername",
+port: "yourportaddress",
+```
+
 Editar el archivo .env para poner las credenciales de cloudinary
 ```
 > $ nano ./.env
 ```
-Modificar el archivo util.ts para modificar las credenciales del Broker MQTT
+Modificar el archivo util.ts para modificar las credenciales del Broker MQTT para modificar el puerto y el host
 ```
 > $ nano ./src/Utils/Utils.ts
 ```
-
+```
+// mqtt credentials
+port: "yourportaddress",
+host: 'youripaddress',
+```
 Compilar el backend
 Si se tiene yarn 
 ```
