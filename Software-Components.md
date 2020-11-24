@@ -14,7 +14,7 @@ Is an open source IoT MQTT message broker based on the Erlang/OTP platform. Erla
 
 # IOTA Hornet
 
-## Web Aplication
+# Web Aplication
 
 # Streams-MQTT-Gateway
 
