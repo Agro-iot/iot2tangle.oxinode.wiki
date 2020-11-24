@@ -1,6 +1,7 @@
 ![circuit_oxinode](https://user-images.githubusercontent.com/69220256/100068492-9dace500-2e05-11eb-83e0-874c20924ee5.png)
 
-** ESP32 Pin G32 to MAX30102 Pin SCL
+# MAX30102
+* ESP32 Pin G32 to MAX30102 Pin SCL
 * ESP32 Pin G33 to MAX30102 Pin SDA
 * ESP32 Pin 3V3 to MAX30102 Pin VCC
 * ESP32 Pin GND to MAX30102 Pin GND
