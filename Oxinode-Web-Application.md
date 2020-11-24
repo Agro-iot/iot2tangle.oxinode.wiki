@@ -54,4 +54,4 @@ En el caso de Ubuntu 18.04LTS ejecutar el comando
 > $ curl -o- -L https://yarnpkg.com/install.sh | bash
 ```
 
-En caso de tener otro sistema operativo o mas documentacion revisar el siguiente manual de instalacion de Yarn [Yarn](https://classic.yarnpkg.com/es-ES/docs/install/)
+En caso de tener otro sistema operativo o mas documentacion revisar el siguiente manual de instalacion de [Yarn](https://classic.yarnpkg.com/es-ES/docs/install/)
