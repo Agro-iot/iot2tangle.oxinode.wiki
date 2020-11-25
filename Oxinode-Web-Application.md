@@ -73,7 +73,7 @@ Se recomienda el uso de Git para clonar con facilidad los repositorios
 ```
 
 ## Cloudinary 
-Es necesario tener una cuenta en cloudinary para el almacenamiento de las imagenes utilizadas en el perfil del usuario
+Es necesario tener una cuenta en cloudinary para el almacenamiento de las imagenes utilizadas para el perfil del usuario
 
 Registrarse si no se posee cuenta en [Cloudinary](https://cloudinary.com/users/login)
 
