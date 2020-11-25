@@ -201,22 +201,22 @@ Edit the .env file to specify the hostname or backend ip and port
 ```
 nano ./src/env.tsx
 ```
-Compilar el frontend
+Compile the frontend
 ```
 yarn build
 ```
 
-> Copiar el contenido de la carpeta build que se encuentra dentro de Oxinode-frontend a la carpeta public que se encuentra dentro de Oxinode-server-frontend
+> Copy the contents of the build folder that is inside Oxinode-frontend to the public folder that is inside Oxinode-server-frontend
 
-Nos dirijimos a:
+We go to:
 ```
 cd Oxinode-server-frontend
 ```
-Si se tiene pm2
+If you have it pm2
 ```
 pm2 start ./src
 ```
-Si no se tiene
+If you don't have
 ```
 node ./src
 ```
