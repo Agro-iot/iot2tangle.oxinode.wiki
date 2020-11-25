@@ -196,4 +196,27 @@ cd Oxinode-frontend
 yarn install
 ```
 Edit the .env file to specify the hostname or backend ip and port
-> Example: ** ht
+> Example: https://23.42.64.24:3001 o http://mydomain.com:3001
+
+```
+nano ./src/env.tsx
+```
+Compilar el frontend
+```
+yarn build
+```
+
+> Copiar el contenido de la carpeta build que se encuentra dentro de Oxinode-frontend a la carpeta public que se encuentra dentro de Oxinode-server-frontend
+
+Nos dirijimos a:
+```
+cd Oxinode-server-frontend
+```
+Si se tiene pm2
+```
+pm2 start ./src
+```
+Si no se tiene
+```
+node ./src
+```
