@@ -4,7 +4,7 @@ Para instalar el SGBD MySQl que se usa en la Aplicacion web es necesario
 Ejecutar en la terminal
 
 ```
-> $ sudo apt-install mysql-server
+> $ sudo apt-get install mysql-server
 ``` 
 
 A continuación, haremos nuestro servidor Mysql mas seguro. Aqui es donde permites las conexiones remotas, Definir la contrasena, etc
@@ -19,7 +19,7 @@ Crear la base de datos que se utilizara para el almacenamiento de los datos
 > $ mysql -u [user] -p
 ```
 ```
-mysql > create database [name]
+mysql > create database [name];
 ```
 ## Instalar nvm (Node Version Manager) (Recomendado)
 Se recomienda nvm para tener multiples versiones de Node js instalado ademas de su facil instalacion
@@ -31,10 +31,6 @@ Ejecutar en la terminal
 ```
 
 Cerrar y volver la terminal o ejecutar este comando para Reinicializar su sesión de terminal.
-
-```
-> $ ~/.bashrc
-```
 
 Por ultimo instalar la ultima version estable de Node js
 ```
