@@ -221,3 +221,8 @@ Si no se tiene
 ```
 > $ node ./src
 ```
+
+## DASHBOARD
+Ingresa a tu ip o hostname y registrate
+
+![dashboard](https://user-images.githubusercontent.com/69220256/100273069-2fae0e00-2f2a-11eb-8c02-5ed9e8b414c5.png)
