@@ -16,8 +16,8 @@
 1. Set up Virtual Machine for Oxinode Server 
 2. Ubuntu Server 18.04 LTS. 
 3. Install IOTA Hornet
-4. Install Oxinode Web Application
-5. Install MQTT Broker
+4. Install MQTT Broker
+5. Install Oxinode Web Application
 6. Install Stream-Gateway-MQTT
 7. Install ESP32 Repositories and IoTSensor Stack
 8. Setup the Oxinode Client (Streams-Subscriber) for remote reading from the tangle.
