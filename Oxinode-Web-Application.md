@@ -52,7 +52,7 @@ sudo apt-get install nodejs npm
 
 If your OS is not Ubuntu
 
-The following address shows the links to download Node js according to your OS [Node js] (https://nodejs.org/en/)
+The following address shows the links to download Node js according to your OS [Node js](https://nodejs.org/en/)
 
 ## Yarn
 It is recommended to install the Yarn package manager to correctly replicate the installation of the web application
@@ -64,7 +64,7 @@ curl -o- -L https://yarnpkg.com/install.sh | bash
 
 It is recommended to close and open the console again to have the commands
 
-If you have another operating system or more documentation, check the following installation manual for [Yarn] (https://classic.yarnpkg.com/es-ES/docs/install/)
+If you have another operating system or more documentation, check the following installation manual for [Yarn](https://classic.yarnpkg.com/es-ES/docs/install/)
 
 ## Git
 Git is recommended for easy cloning of repositories
@@ -75,7 +75,7 @@ sudo apt-get install git
 ## Cloudinary
 It is necessary to have an account in cloudinary for the storage of the images used for the user's profile
 
-Register if you do not have an account in [Cloudinary] (https://cloudinary.com/users/login)
+Register if you do not have an account in [Cloudinary](https://cloudinary.com/users/login)
 
 ## PM2 (Recommended)
 It is a process manager for the JavaScript Node.js runtime. that will help us keep our code running in the background
@@ -132,7 +132,7 @@ password_email_topicos = your password email
 nano ./.env
 ```
 Modify the util.ts file to modify the MQTT broker credentials to modify the port and host.
-If you do not have an mqtt Broker, we provide you with a guide on how to obtain one [here] (https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Setup-an-MQTT-Broker- (EMQX))
+If you do not have an mqtt Broker, we provide you with a guide on how to obtain one [here](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Setup-an-MQTT-Broker- (EMQX))
 ```
 nano ./src/Utils/Utils.ts
 ```
