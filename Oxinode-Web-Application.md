@@ -198,6 +198,11 @@ Compilar el frontend
 
 > ### **Copiar el contenido de la carpeta build que se encuentra dentro de Oxinode-frontend a la carpeta public que se encuentra dentro de Oxinode-server-frontend**
 
+
+Nos dirijimos a:
+```
+> $ cd Oxinode-server-frontend
+```
 Si se tiene pm2
 
 ```
