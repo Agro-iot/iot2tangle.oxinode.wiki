@@ -132,7 +132,7 @@ password_email_topicos= your password email
 > $ nano ./.env
 ```
 Modificar el archivo util.ts para modificar las credenciales del Broker MQTT para modificar el puerto y el host.
-Si no tienes un Broker mqtt, te brindamos una guia de como obtener un [aqui](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Setup-an-MQTT-Broker-(EMQX))
+Si no tienes un Broker mqtt, te brindamos una guia de como obtener uno [aqui](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Setup-an-MQTT-Broker-(EMQX))
 ```
 > $ nano ./src/Utils/Utils.ts
 ```
