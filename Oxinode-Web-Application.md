@@ -184,8 +184,8 @@ Instalar las dependencias
 ```
 > $ yarn install 
 ```
-Editar el archivo .env para especificar el nombre del host o ip del backend
-> Ejemplo: **https://23.42.64.24** o **http://fsfsf.com**
+Editar el archivo .env para especificar el nombre del host o ip del backend y el puerto
+> Ejemplo: **https://23.42.64.24** o **http://fsfsf.com:3001**
 ```
 > $ nano ./src/env.tsx
 ```
