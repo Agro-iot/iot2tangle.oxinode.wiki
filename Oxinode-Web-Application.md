@@ -137,7 +137,7 @@ Modificar el archivo util.ts para modificar las credenciales del Broker MQTT par
 // mqtt credentials
 mqtt.connect('mqtt://ipbroker'
 port: "yourportaddress"
-host: 'youripaddress'
+host: 'ipbroker'
 ```
 Compilar el backend
 Si se tiene yarn 
