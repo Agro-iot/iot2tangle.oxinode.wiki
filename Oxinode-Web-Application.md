@@ -114,9 +114,11 @@ port: "yourportaddress",
 ```
 
 Editar el archivo .env para poner las credenciales de cloudinary
-ssl=on significa que se tiene certificado SSL y se debe especificar las rutas en private_key, certificate y ca
+> ssl=on significa que se tiene certificado SSL y se debe especificar las rutas en private_key, certificate y ca
 
-ssl=off sigifica que no se tiene ssl y se genera un servidor http
+> ssl=off sigifica que no se tiene ssl y se genera un servidor http
+
+> Poner las credenciales de cloudinary
 ```
 > $ nano ./.env
 ```
@@ -156,7 +158,7 @@ Clonar el repositorio publico
 > $ git clone https://github.com/israel-lpz/Oxinode-server-frontend.git 
 ```
 ```
-> $ cd Oxinode-server-frontend.git 
+> $ cd Oxinode-server-frontend
 ```
 ```
 > $ yarn install
