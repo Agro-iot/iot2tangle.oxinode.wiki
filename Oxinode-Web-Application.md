@@ -220,3 +220,5 @@ Si no se tiene
 ```
 node ./src
 ```
+# DASHBOARD
+Ingresa a tu ip o hostname y registrate
