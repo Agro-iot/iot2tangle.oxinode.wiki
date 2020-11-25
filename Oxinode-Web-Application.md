@@ -149,7 +149,7 @@ o con npm
 > $ npm run build
 ```
 
-Si se tiene PM2 para iniciarlo en segundo plano 
+Para iniciarlo en segundo plano si se tiene PM2 
 ```
 > $ pm2 start build/
 ```
