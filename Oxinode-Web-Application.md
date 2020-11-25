@@ -1,111 +1,111 @@
-# Prerequisitos para compilar
+# Prerequisites for compiling
 ## MySQL
-Para instalar el SGBD MySQl que se usa en la Aplicacion web es necesario 
-Ejecutar en la terminal
+To install the SGBD MySQl that is used in the web application it is necessary
+Run in terminal
 
 ```
-> $ sudo apt-get install mysql-server
-``` 
-
-A continuación, haremos nuestro servidor Mysql mas seguro. Aqui es donde permites las conexiones remotas, Definir la contrasena, etc
-
-En la mayoria de preguntas se responde un si
-```
-> $ sudo mysql_secure_installation
+sudo apt-get install mysql-server
 ```
 
-Crear la base de datos que se utilizara para el almacenamiento de los datos
-```
-> $ mysql -u [user] -p
-```
-```
-mysql > create database [name];
-```
-## Instalar nvm (Node Version Manager) (Recomendado)
-Se recomienda nvm para tener multiples versiones de Node js instalado ademas de su facil instalacion
+Next, we will make our Mysql server more secure. This is where you allow remote connections, Define the password, etc.
 
-
-Ejecutar en la terminal
+In most questions, a yes is answered
 ```
-> $ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.36.0/install.sh | bash
+sudo mysql_secure_installation
 ```
 
-Cerrar y volver la terminal o ejecutar este comando para Reinicializar su sesión de terminal.
-
-Por ultimo instalar la ultima version estable de Node js
+Create the database that will be used to store the data
 ```
-> $ nvm install --lts
+mysql -u [user] -p
 ```
-
-## Instalar Node js
-(Saltar este paso si se ha instalado nvm) 
-
-Para instalar nodejs en Ubuntu 18.04LTS ejecutar el siguiente comando en la terminal
-
 ```
-> $ sudo apt-get update
+mysql> create database [name];
 ```
+## Install nvm (Node Version Manager) (Recommended)
+Nvm is recommended to have multiple versions of Node js installed in addition to its easy installation
 
+
+Run in terminal
 ```
-> $ sudo apt-get install nodejs npm
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.36.0/install.sh | bash
 ```
 
-En caso de tu SO no sea Ubuntu
+Close and return the terminal or run this command to Reinitialize your terminal session.
 
-En la siguiente direccion se muestra los enlaces para descargar Node js segun tu SO [Node js](https://nodejs.org/en/)
+Finally install the latest stable version of Node js
+```
+$ nvm install --lts
+```
+
+## Install Node js
+(Skip this step if nvm is installed)
+
+To install nodejs on Ubuntu 18.04LTS run the following command in the terminal
+
+```
+sudo apt-get update
+```
+
+```
+sudo apt-get install nodejs npm
+```
+
+If your OS is not Ubuntu
+
+The following address shows the links to download Node js according to your OS [Node js] (https://nodejs.org/en/)
 
 ## Yarn
-Se recomienda instalar el gestor de paquetes Yarn para replicar de forma correcta la instalacion de la aplicacion web
+It is recommended to install the Yarn package manager to correctly replicate the installation of the web application
 
-En el caso de Ubuntu 18.04LTS ejecutar el comando
+In the case of Ubuntu 18.04LTS run the command
 ```
-> $ curl -o- -L https://yarnpkg.com/install.sh | bash
+curl -o- -L https://yarnpkg.com/install.sh | bash
 ```
 
-Se recomienda cerrar y abrir la consola de nuevo para disponer de los comandos
+It is recommended to close and open the console again to have the commands
 
-En caso de tener otro sistema operativo o mas documentacion revisar el siguiente manual de instalacion de [Yarn](https://classic.yarnpkg.com/es-ES/docs/install/)
+If you have another operating system or more documentation, check the following installation manual for [Yarn] (https://classic.yarnpkg.com/es-ES/docs/install/)
 
 ## Git
-Se recomienda el uso de Git para clonar con facilidad los repositorios
+Git is recommended for easy cloning of repositories
 ```
-> $ sudo apt-get install git
-```
-
-## Cloudinary 
-Es necesario tener una cuenta en cloudinary para el almacenamiento de las imagenes utilizadas para el perfil del usuario
-
-Registrarse si no se posee cuenta en [Cloudinary](https://cloudinary.com/users/login)
-
-## PM2 (Recomendado)
-Es un administrador de procesos para el tiempo de ejecución de JavaScript Node.js. que nos ayudara a mantener nuestro codigo en ejecucion en segundo plano
-
-
-Si se tiene npm instalado
-```
-> $ npm i pm2 -g
-```
-o con yarn
-```
-> $ yarn global add pm2
+sudo apt-get install git
 ```
 
-# Instalacion y ejecucion de la aplicacion web
-## Servidor
-Clonar el repositorio publico del backend de oxinode
+## Cloudinary
+It is necessary to have an account in cloudinary for the storage of the images used for the user's profile
+
+Register if you do not have an account in [Cloudinary] (https://cloudinary.com/users/login)
+
+## PM2 (Recommended)
+It is a process manager for the JavaScript Node.js runtime. that will help us keep our code running in the background
+
+
+If you have npm installed
 ```
-> $ git clone https://github.com/israel-lpz/Oxinode-backend.git
+npm i pm2 -g
 ```
-Instalar las dependencias
+or with yarn
 ```
-> $ cd Oxinode-backend
+yarn global add pm2
+```
+
+# Installation and execution of the web application
+## Server
+Clone the public repository from the oxinode backend
+```
+git clone https://github.com/israel-lpz/Oxinode-backend.git
+```
+Install dependencies
+```
+cd Oxinode-backend
 ```
 ```
-> $ yarn install 
+yarn install
 ```
-Editar el archivo de configuracion de la conexion BD para poner las credenciales
+Edit the configuration file of the DB connection to put the credentials
 ```
-> $ nano ./src/DB/configDB.ts
+nano ./src/DB/configDB.ts
 ```
 ```
 database: "yourdatabasename",
@@ -115,117 +115,85 @@ username: "yourusername",
 port: "yourportaddress",
 ```
 
-Editar el archivo .env para poner las credenciales de cloudinary
-> ssl=on significa que se tiene certificado SSL y se debe especificar las rutas en private_key, certificate y ca
+Edit the .env file to put the cloudinary credentials
+> ssl = on means that you have an SSL certificate and you must specify the routes in private_key, certificate and ca
 
-> ssl=off sigifica que no se tiene ssl y se genera un servidor http
+> ssl = off means that there is no ssl and an http server is generated
 
-> Poner las credenciales de cloudinary
+> Put the cloudinary credentials
 
-> Colocar el correo de hotmail que sera utilizado para enviar los correos con los topicos a los usuarios en la variable correo_topicos
+> Place the hotmail email that will be used to send the emails with the topics to the users in the variable mail_topics
 ```
 # Mail used to send topics by email
-email_topicos= your email
-password_email_topicos= your password email
+email_topicos = your email
+password_email_topicos = your password email
 ```
 ```
-> $ nano ./.env
+nano ./.env
 ```
-Modificar el archivo util.ts para modificar las credenciales del Broker MQTT para modificar el puerto y el host.
-Si no tienes un Broker mqtt, te brindamos una guia de como obtener uno [aqui](https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Setup-an-MQTT-Broker-(EMQX))
+Modify the util.ts file to modify the MQTT broker credentials to modify the port and host.
+If you do not have an mqtt Broker, we provide you with a guide on how to obtain one [here] (https://github.com/Agro-iot/iot2tangle.oxinode/wiki/Setup-an-MQTT-Broker- (EMQX))
 ```
-> $ nano ./src/Utils/Utils.ts
+nano ./src/Utils/Utils.ts
 ```
 ```
 // mqtt credentials
-mqtt.connect('mqtt://ipbroker'
+mqtt.connect ('mqtt: // ipbroker'
 port: "yourportaddress"
 host: 'ipbroker'
 ```
-Compilar el backend
-Si se tiene yarn 
+Build the backend
+If you have yarn
 ```
-> $ yarn build
+yarn build
 ```
-o con npm
+or with npm
 ```
-> $ npm run build
-```
-
-Para iniciarlo en segundo plano si se tiene PM2 
-```
-> $ pm2 start build/
-```
-De lo contrario
-```
-> $ node build/
+npm run build
 ```
 
-El puerto por defecto del backend es 3001
+To start it in the background if you have PM2
+```
+pm2 start build /
+```
+On the contrary
+```
+node build /
+```
 
-## Server para el frontend
-Clonar el repositorio publico 
-```
-> $ git clone https://github.com/israel-lpz/Oxinode-server-frontend.git 
-```
-```
-> $ cd Oxinode-server-frontend
-```
-```
-> $ yarn install
-```
-Editar el archivo .env
+The default backend port is 3001
 
-ssl=on significa que se tiene certificado SSL y se debe especificar las rutas en private_key, certificate y ca
-
-ssl=off sigifica que no se tiene ssl y se genera un servidor http
+## Server for the frontend
+Clone the public repository
 ```
-> $ nano ./.env
+git clone https://github.com/israel-lpz/Oxinode-server-frontend.git
+```
+```
+cd Oxinode-server-frontend
+```
+```
+yarn install
+```
+Edit the .env file
+
+ssl = on means that you have an SSL certificate and you must specify the routes in private_key, certificate and ca
+
+ssl = off means that there is no ssl and an http server is generated
+```
+nano ./.env
 ```
 
 ## Frontend
-Clonar el repositorio publico del frontend de oxinode
+Clone the public repository from the oxinode frontend
 ```
-> $ git clone https://github.com/israel-lpz/Oxinode-frontend.git 
+git clone https://github.com/israel-lpz/Oxinode-frontend.git
 ```
-Instalar las dependencias
+Install dependencies
 ```
-> $ cd Oxinode-frontend
+cd Oxinode-frontend
 ```
 ```
-> $ yarn install 
+yarn install
 ```
-Editar el archivo .env para especificar el nombre del host o ip del backend y el puerto
-> Ejemplo: **https://23.42.64.24** o **http://fsfsf.com:3001**
-```
-> $ nano ./src/env.tsx
-```
-
-Compilar el frontend
-
-```
-> $ yarn build
-```
-
-> ### **Copiar el contenido de la carpeta build que se encuentra dentro de Oxinode-frontend a la carpeta public que se encuentra dentro de Oxinode-server-frontend**
-
-
-Nos dirijimos a:
-```
-> $ cd Oxinode-server-frontend
-```
-Si se tiene pm2
-
-```
-> $ pm2 start ./src
-```
-
-Si no se tiene
-```
-> $ node ./src
-```
-
-## DASHBOARD
-Ingresa a tu ip o hostname y registrate
-
-![dashboard](https://user-images.githubusercontent.com/69220256/100273069-2fae0e00-2f2a-11eb-8c02-5ed9e8b414c5.png)
+Edit the .env file to specify the hostname or backend ip and port
+> Example: ** ht
