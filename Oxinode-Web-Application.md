@@ -119,6 +119,8 @@ Editar el archivo .env para poner las credenciales de cloudinary
 > ssl=off sigifica que no se tiene ssl y se genera un servidor http
 
 > Poner las credenciales de cloudinary
+
+> Colocar el correo de hotmail que sera utilizado para enviar los correos con los topicos a los usuarios en la variable correo_topicos
 ```
 > $ nano ./.env
 ```
