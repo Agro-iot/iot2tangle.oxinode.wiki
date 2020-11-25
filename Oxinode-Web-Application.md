@@ -114,6 +114,9 @@ port: "yourportaddress",
 ```
 
 Editar el archivo .env para poner las credenciales de cloudinary
+ssl=on significa que se tiene certificado SSL y se debe especificar las rutas en private_key, certificate y ca
+
+ssl=off sigifica que no se tiene ssl y se genera un servidor http
 ```
 > $ nano ./.env
 ```
@@ -173,7 +176,7 @@ Instalar las dependencias
 ```
 Editar el archivo .env para especificar la url del backend
 ```
-> $ nano ./src/env.ts
+> $ nano ./src/env.tsx
 ```
 
 Compilar el frontend
@@ -182,12 +185,7 @@ Compilar el frontend
 > $ yarn build
 ```
 
-Copiar el contenido de la carpeta build dentro de la carpeta oxinode-server-frontend/public
-
-ir a la carpeta de oxinode-server-frontend
-```
-> $ cd [Directorio de oxinode-server-frontend]
-```
+> ### **Copiar el contenido de la carpeta build que se encuentra dentro de Oxinode-frontend a la carpeta public que se encuentra dentro de Oxinode-server-frontend**
 
 Si se tiene pm2
 
