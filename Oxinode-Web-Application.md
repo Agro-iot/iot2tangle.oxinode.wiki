@@ -161,6 +161,14 @@ Clonar el repositorio publico
 ```
 > $ yarn install
 ```
+Editar el archivo .env
+
+ssl=on significa que se tiene certificado SSL y se debe especificar las rutas en private_key, certificate y ca
+
+ssl=off sigifica que no se tiene ssl y se genera un servidor http
+```
+> $ nano ./.env
+```
 
 ## Frontend
 Clonar el repositorio publico del frontend de oxinode
