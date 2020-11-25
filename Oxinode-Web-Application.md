@@ -122,6 +122,11 @@ Editar el archivo .env para poner las credenciales de cloudinary
 
 > Colocar el correo de hotmail que sera utilizado para enviar los correos con los topicos a los usuarios en la variable correo_topicos
 ```
+# Mail used to send topics by email
+email_topicos= your email
+password_email_topicos= your password email
+```
+```
 > $ nano ./.env
 ```
 Modificar el archivo util.ts para modificar las credenciales del Broker MQTT para modificar el puerto y el host
