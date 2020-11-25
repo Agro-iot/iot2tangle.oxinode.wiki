@@ -221,6 +221,6 @@ If you don't have
 node ./src
 ```
 # DASHBOARD
-Ingresa a tu ip o hostname y registrate
+Enter your ip or hostname and register
 
 ![dashboard](https://user-images.githubusercontent.com/69220256/100280599-6e49c580-2f36-11eb-94d3-cced47f7b219.png)
