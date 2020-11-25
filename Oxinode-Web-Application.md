@@ -79,6 +79,8 @@ Registrarse si no se posee cuenta en [Cloudinary](https://cloudinary.com/users/l
 
 ## PM2 (Recomendado)
 Es un administrador de procesos para el tiempo de ejecución de JavaScript Node.js. que nos ayudara a mantener nuestro codigo en ejecucion en segundo plano
+
+
 Si se tiene npm instalado
 ```
 > $ npm i pm2 -g
