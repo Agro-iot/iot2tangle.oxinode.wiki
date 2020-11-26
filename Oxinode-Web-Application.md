@@ -154,11 +154,11 @@ npm run build
 
 To start it in the background if you have PM2
 ```
-pm2 start build /
+pm2 start build 
 ```
 On the contrary
 ```
-node build /
+node build 
 ```
 
 The default backend port is 3001
