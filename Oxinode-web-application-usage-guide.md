@@ -45,3 +45,8 @@ Definir las reglas para recibir notificaciones en tiempo real en telegram
 Aqui puedes solicitar los datos ingresados en una fecha y ahora especifica
 
 ![image](https://user-images.githubusercontent.com/69220256/100332506-7853de80-2f9f-11eb-83b9-224e6c00924e.png)
+
+# 7) Descargar
+Descargar los datos del dispositivo en una hoja de Excel
+
+![image](https://user-images.githubusercontent.com/69220256/100332873-ebf5eb80-2f9f-11eb-8438-f05b69fc76fb.png)
