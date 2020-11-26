@@ -30,10 +30,13 @@ Definir las reglas para recibir notificaciones en tiempo real en telegram
 
 ![image](https://user-images.githubusercontent.com/69220256/100331441-278fb600-2f9e-11eb-8846-ad21bbece89a.png)
 
+## En Telegram
+
 ![image](https://user-images.githubusercontent.com/69220256/100332115-ffed1d80-2f9e-11eb-8f1c-36b178b4f73d.png)
 
 ## Comandos definidos
 /devices -> Para solicitar el ultimo dato obtenido del dispositivo
+
 /direccion -> Para obtener la direccion del usuario
 
 ![image](https://user-images.githubusercontent.com/69220256/100332344-45a9e600-2f9f-11eb-8de1-f0325e7ea41b.png)
