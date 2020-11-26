@@ -94,11 +94,11 @@ yarn global add pm2
 ## Server
 Clone the public repository from the oxinode backend
 ```
-git clone https://github.com/israel-lpz/Oxinode-backend.git
+git clone https://github.com/Agro-iot/iot2tangle.oxinode.git
 ```
 Install dependencies
 ```
-cd Oxinode-backend
+cd /iot2tangle.oxinode/Oxinode-Web-Application/Oxinode-backend
 ```
 ```
 yarn install
@@ -164,12 +164,9 @@ node build /
 The default backend port is 3001
 
 ## Server for the frontend
-Clone the public repository
+
 ```
-git clone https://github.com/israel-lpz/Oxinode-server-frontend.git
-```
-```
-cd Oxinode-server-frontend
+cd cd /iot2tangle.oxinode/Oxinode-Web-Application/Oxinode-server-frontend
 ```
 ```
 yarn install
@@ -184,13 +181,10 @@ nano ./.env
 ```
 
 ## Frontend
-Clone the public repository from the oxinode frontend
-```
-git clone https://github.com/israel-lpz/Oxinode-frontend.git
-```
+
 Install dependencies
 ```
-cd Oxinode-frontend
+cd cd /iot2tangle.oxinode/Oxinode-Web-Application/Oxinode-frontend
 ```
 ```
 yarn install
