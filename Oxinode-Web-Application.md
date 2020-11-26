@@ -92,7 +92,7 @@ yarn global add pm2
 
 # Installation and execution of the web application
 ## Server
-Clone the public repository from the oxinode backend
+Clone the public repository from the oxinode 
 ```
 git clone https://github.com/Agro-iot/iot2tangle.oxinode.git
 ```
