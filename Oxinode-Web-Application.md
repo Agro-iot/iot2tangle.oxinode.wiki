@@ -125,7 +125,7 @@ Edit the .env file to put the cloudinary credentials
 > Place the hotmail email that will be used to send the emails with the topics to the users in the variable mail_topics
 ```
 # Mail used to send topics by email
-email_topicos = your email
+email_topicos = your email // example@hotmail.com
 password_email_topicos = your password email
 ```
 ```
@@ -196,7 +196,7 @@ cd Oxinode-frontend
 yarn install
 ```
 Edit the .env file to specify the hostname or backend ip and port
-> Example: https://23.42.64.24:3001 o http://mydomain.com:3001
+> Example: https://myip:3001 o http://mydomain.com:3001
 
 ```
 nano ./src/env.tsx
