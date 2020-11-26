@@ -204,7 +204,7 @@ yarn build
 
 We go to:
 ```
-cd Oxinode-server-frontend
+cd /iot2tangle.oxinode/Oxinode-Web-Application/Oxinode-server-frontend
 ```
 If you have it pm2
 ```
