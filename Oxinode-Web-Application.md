@@ -166,7 +166,7 @@ The default backend port is 3001
 ## Server for the frontend
 
 ```
-cd cd /iot2tangle.oxinode/Oxinode-Web-Application/Oxinode-server-frontend
+cd /iot2tangle.oxinode/Oxinode-Web-Application/Oxinode-server-frontend
 ```
 ```
 yarn install
@@ -184,7 +184,7 @@ nano ./.env
 
 Install dependencies
 ```
-cd cd /iot2tangle.oxinode/Oxinode-Web-Application/Oxinode-frontend
+cd /iot2tangle.oxinode/Oxinode-Web-Application/Oxinode-frontend
 ```
 ```
 yarn install
